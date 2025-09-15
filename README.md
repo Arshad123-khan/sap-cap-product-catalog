@@ -43,8 +43,9 @@ It is designed as a portfolio project to showcase **CAP, OData services, authent
 ---
 
 ## 📂 Project Structure
+
 product-catalog/
-├── app/ # Fiori applications (UI),
+├── app/ # Fiori applications (UI)
 ├── db/ # Data models (schema.cds)
 ├── srv/ # Service definitions and handlers
 ├── package.json # Project configuration

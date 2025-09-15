@@ -28,7 +28,25 @@
         "credentials": {
           "url": "db.sqlite"
         }
+      },
+      "auth": {
+      "kind": "basic",
+      "users": {
+          "admin": {
+            "password": "admin",
+            "roles": [ "admin" ]
+          },
+          "viewer": {
+            "password": "viewer",
+            "roles": []
+          }         
+        }
       }
     }
-  }
+  },
+  
+  "sapux": [
+    "app/admin-books",
+    "app/browse"
+  ]
 }
